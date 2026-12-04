@@ -11,16 +11,14 @@ const panierItemss = document.getElementsByClassName("cartItems");
 const panierTotal = document.getElementById("cartTotal");
 const panierCount = document.getElementById("cartCount");
 
-//  Charger les cours
-// fetch("./data/data.json")
+//  dart hadi hya likatkhali data dyali bach ta9ra f code 
 fetch("./data/data.json")
     .then(response => response.json())
-    .then(response => response.json())
     .then(data => {
-
-        cours = data
+        cours = data;
         afficher();
     });
+
 
 //  Afficher les cours
 function afficher() {
@@ -31,12 +29,12 @@ function afficher() {
     let texte = recherche.value.toLowerCase()
     let cat = categorie.value;
 
-    // for (let i = cours ) {
+    // hya 
     for (let i = 0; i < cours.length; i++) {
-        let c = cours [i];
+        let c = cours[i];
 
-        // if (!c.title.toLowerCase().includes(texte)) {
-        if ( !c.title.toLowerCase().includes(texte)) {
+        // if (! c.title.toLowerCase().includes(texte)) {
+        if (!c.title.toLowerCase().includes(texte)) {
             continue;
         }
 
@@ -57,7 +55,7 @@ function afficher() {
                 <button
                     type="button"
                     onclick="ajouterAuPanier(${c.id})"
-                    ${c.seats <= 0 ? "disabled" :  ""}
+                    ${c.seats <= 0 ? "disabled" : ""}
                 >
                     ${c.seats <= 0 ? "Complet" : "Ajouter au panier"}
                 </button>
@@ -67,9 +65,6 @@ function afficher() {
 }
 
 
-
-
-
 // 3. Ajouter un cours au panier
 //  Ajouter un cours au panier
 function ajouterAuPanier(id) {
@@ -77,7 +72,7 @@ function ajouterAuPanier(id) {
 
     if (!c || c.seats <= 0) return;
 
-    let existe = panier.find(item  => item.id === id);
+    let existe = panier.find(item => item.id === id);
 
     if (existe) return;
 
@@ -101,11 +96,15 @@ function afficherPanier() {
             <div class="cart-item">
                 <h3>${c.title}</h3>
                 <p>${c.price} DH / mois</p>
+            
 
                 <button
                     type="button"
                     onclick="supprimerDuPanier(${c.id})"
                 >
+                <button 
+                    type= "button"
+                    onclick="supprimerDuPanier(${c.id})"
                     Retirer
                 </button>
             </div>

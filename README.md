@@ -50,12 +50,3 @@ Ce projet permet de gérer le cycle de vie complet des inscriptions candidats : 
 
 ---
 
-## 📁 Architecture du Projet
-
-```text
-├── index.html
-├── README.md
-├── css/
-│   └── style.css
-└── js/
-    └── app.js                  # Point d'entrée principal
