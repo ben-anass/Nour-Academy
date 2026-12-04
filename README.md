@@ -23,12 +23,3 @@ Ce projet permet de gérer le cycle de vie complet des inscriptions candidats : 
 
 ## ✨ Fonctionnalités Principales
 
-### ⚙️ Cœur de l'application (Obligatoire)
-* **NOUR-01 : Architecture ES Modules** — Organisation modulaire du code (`import`/`export`) avec point d'entrée unique (`main.js`).
-* **NOUR-02 : Données Demo & Persistance** — Initialisation automatique des données de démonstration et stockage local via `localStorage`.
-* **NOUR-03 : Affichage des Inscriptions** — Tableau dynamique affichant les détails des candidats.
-* **NOUR-04 : Ajout & Validation** — Formulaire dynamique avec validation stricte des champs et emails.
-* **NOUR-05 : Édition & Suppression** — Modification en ligne et suppression sécurisée avec modale de confirmation.
-* **NOUR-06 : Recherche & Tri** — Barre de recherche en temps réel, filtres par statut et tri multi-colonnes.
-* **NOUR-07 : Tableau de Bord (Dashboard)** — Indicateurs clés (KPIs) et statistiques mis à jour dynamiquement.
-* **NOUR-12 : Tests, Responsive & Accessibilité** — Interface adaptative (Mobile/Desktop), navigation au clavier (A11y) et tests automatisés.
