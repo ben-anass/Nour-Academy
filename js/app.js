@@ -1,3 +1,4 @@
+
 let cours = [];
 let panier = [];
 
@@ -6,27 +7,33 @@ const recherche = document.getElementById("filterSearch");
 const categorie = document.getElementById("filterSubject");
 
 const panierItems = document.getElementById("cartItems");
+const panierItemss = document.getElementsByClassName("cartItems");
 const panierTotal = document.getElementById("cartTotal");
 const panierCount = document.getElementById("cartCount");
 
-// 1. Charger les cours
+//  dart hadi hya likatkhali data dyali bach ta9ra f code 
 fetch("./data/data.json")
     .then(response => response.json())
     .then(data => {
-        cours = data
+        cours = data;
         afficher();
     });
 
-// 2. Afficher les cours
+
+//  Afficher les cours
 function afficher() {
+
+    liste.innerHTML = "";
     liste.innerHTML = "";
 
-    let texte = recherche.value.toLowerCase();
+    let texte = recherche.value.toLowerCase()
     let cat = categorie.value;
 
+    // hya 
     for (let i = 0; i < cours.length; i++) {
         let c = cours[i];
 
+        // if (! c.title.toLowerCase().includes(texte)) {
         if (!c.title.toLowerCase().includes(texte)) {
             continue;
         }
@@ -34,6 +41,9 @@ function afficher() {
         if (cat !== "" && cat !== "all" && c.subject !== cat) {
             continue;
         }
+
+
+
 
         liste.innerHTML += `
             <div class="course-card">
@@ -55,10 +65,8 @@ function afficher() {
 }
 
 
-
-
-
 // 3. Ajouter un cours au panier
+//  Ajouter un cours au panier
 function ajouterAuPanier(id) {
     let c = cours.find(c => c.id === id);
 
@@ -68,12 +76,12 @@ function ajouterAuPanier(id) {
 
     if (existe) return;
 
-    panier.push(c);
+    panier.push(c)
 
     afficherPanier();
 }
 
-// 4. Afficher le panier
+//  Afficher le panier
 function afficherPanier() {
     panierItems.innerHTML = "";
 
@@ -88,11 +96,15 @@ function afficherPanier() {
             <div class="cart-item">
                 <h3>${c.title}</h3>
                 <p>${c.price} DH / mois</p>
+            
 
                 <button
                     type="button"
                     onclick="supprimerDuPanier(${c.id})"
                 >
+                <button 
+                    type= "button"
+                    onclick="supprimerDuPanier(${c.id})"
                     Retirer
                 </button>
             </div>
@@ -109,7 +121,7 @@ function afficherPanier() {
         panier.length === 0;
 }
 
-// 5. Supprimer un cours
+//  Supprimer un cours
 function supprimerDuPanier(id) {
     panier = panier.filter(c => c.id !== id);
 
@@ -117,7 +129,7 @@ function supprimerDuPanier(id) {
     afficher();
 }
 
-// 6. Recherche et catégorie
+//  Recherche et catégorie
 recherche.addEventListener("input", afficher);
 categorie.addEventListener("change", afficher);
 
@@ -238,7 +250,7 @@ formulaire.addEventListener("submit", function (event) {
 
     motDePasse.addEventListener("input", function () {
         const valeur = motDePasse.value;
-        let         score = 0;
+        let score = 0;
 
         if (valeur.length >= 8) score++;
         if (/[A-Z]/.test(valeur)) score++;
@@ -261,8 +273,8 @@ formulaire.addEventListener("submit", function (event) {
         barreForce.style.width = (score * 20) + "%";
         barreForce.style.background =
             score <= 2 ? "#ef4444" :
-            score === 3 ? "#f59e0b" :
-            score === 4 ? "#3b82f6" : "#22c55e";
+                score === 3 ? "#f59e0b" :
+                    score === 4 ? "#3b82f6" : "#22c55e";
     });
 
 });
