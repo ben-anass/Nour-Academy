@@ -41,12 +41,3 @@ Ce projet permet de gérer le cycle de vie complet des inscriptions candidats : 
 
 ---
 
-## 🛠 Technologies & Outils
-
-* **HTML5** (Sémantique & Accessibilité ARIA)
-* **CSS3** (Flexbox, CSS Grid, Responsive Design)
-* **JavaScript** (ES6+, ES Modules)
-* **Versionning** : Git & GitHub
-
----
-
