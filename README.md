@@ -32,12 +32,3 @@ Ce projet permet de gérer le cycle de vie complet des inscriptions candidats : 
 * **NOUR-06 : Recherche & Tri** — Barre de recherche en temps réel, filtres par statut et tri multi-colonnes.
 * **NOUR-07 : Tableau de Bord (Dashboard)** — Indicateurs clés (KPIs) et statistiques mis à jour dynamiquement.
 * **NOUR-12 : Tests, Responsive & Accessibilité** — Interface adaptative (Mobile/Desktop), navigation au clavier (A11y) et tests automatisés.
-
-### 🌟 Fonctionnalités Bonus
-* **NOUR-08 : Navigation SPA** — Routage côté client géré via l'URL Hash (`#dashboard`, `#inscriptions`).
-* **NOUR-09 : Pagination** — Découpage du tableau à 10 lignes par page avec navigation intuitive.
-* **NOUR-10 : Export CSV** — Exportation des données filtrées au format `.csv` (encodage UTF-8).
-* **NOUR-11 : Annulation (Undo)** — Notification temporaire (5s) permettant d'annuler la dernière suppression.
-
----
-
