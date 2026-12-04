@@ -14,12 +14,3 @@ Une application web moderne, fluide et performante de gestion des inscriptions, 
 - [Équipe](#-équipe)
 
 ---
-
-## 📌 Présentation
-
-Ce projet permet de gérer le cycle de vie complet des inscriptions candidats : création, consultation, mise à jour, suppression (CRUD), analyse statistique, recherche dynamique, filtrage avancé et exportation de données.
-
----
-
-## ✨ Fonctionnalités Principales
-
